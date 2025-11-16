@@ -30,5 +30,5 @@ A fully cleaned, analysis-ready dataset suitable for:
 
 ## 📄 Author
 **Mohammad Syazwan B Onn**  
-Master’s in Data Science  
-Upwork Data Cleaning & Analytics Specialist
+MsC in Data Science  
+Machine Learning & Analytics Specialist
